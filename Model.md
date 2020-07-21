@@ -1,0 +1,1 @@
+Here we can document the model description, it could be great have a notebook with instructions to obtain the model and change this one to DephtAI framework.
