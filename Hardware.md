@@ -15,6 +15,8 @@ We had to change the reference of the camera we were going to use, as the OAK-D 
 
 ![We need to use DepthAI on our existing host (RPi). Since the AI/vision processing is done on the Myriad X, a typical desktop could handle tens of DepthAIs plugged in (the effective limit is how many USB ports the host can handle)](https://docs.luxonis.com/images/products/depthai-edition-usb.jpg) ![4K, 60Hz video camera with 12 MP stills and 4056 x 3040-pixel resolution.](https://docs.luxonis.com/images/products/color-camera.jpg) ![Depth + AI are needed, we need to use a modular, high-frame-rate, excellent-depth-quality cameras which can be separated to set up the stereo baseline.](https://docs.luxonis.com/images/products/stereo-cameras.jpg)
 
+We need to use DepthAI on our existing host (RPi). Since the AI/vision processing is done on the Myriad X, a typical desktop could handle tens of DepthAIs plugged in (the effective limit is how many USB ports the host can handle). 4K, 60Hz video camera with 12 MP stills and 4056 x 3040-pixel resolution. Depth + AI are needed, we need to use a modular, high-frame-rate, excellent-depth-quality cameras which can be separated to set up the stereo baseline.
+
 [Connecting video cameras via FFC ports](https://www.youtube.com/watch?v=KQlFvodQ3nM)
 
 **Minimum Depth Distance Calculation**
