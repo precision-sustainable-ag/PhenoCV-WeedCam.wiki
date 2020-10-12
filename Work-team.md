@@ -1,0 +1,1 @@
+We need a small biography of each one (5 lines max) and if possible a photo. 
