@@ -1,4 +1,1 @@
-Texas: 
-Palmer amaranth, Common waterhemp, Johnsongrass, Ivyleaf morning glory, Texas millet.
-
-Maryland and North Carolina:
+In the first solution proposed with the OAK-D Camera, we will seek a hierarchical classification of weeds, for now, we will implement the classification of broadleaf weeds, grasses, and soil. In future developments, we will consider weed detection by species.
