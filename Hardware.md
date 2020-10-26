@@ -21,9 +21,11 @@ We need to use DepthAI on our existing host (RPi). Since the AI/vision processin
 
 **Minimum Depth Distance Calculation**
 
-
+We were following the instructions [here](https://docs.luxonis.com/faq/#mindepths) to get the minimum distance. In our case, we selected a baseline of 2.7 cm to get a minimum depth distance of 19.6 cm.
 
 **CAD design**
+
+
 
 
 # Setting Up
