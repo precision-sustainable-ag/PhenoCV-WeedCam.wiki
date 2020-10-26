@@ -1,4 +1,4 @@
-**Welcome to the OAK-D-Weed-Cam wiki!**
+**Welcome to the PhenoCV-Weed-Cam wiki!**
 
 We're doing something fun and functional here. We have managed to be among the strong proposals of the competition that launched OpenCV, Luxonis and Intel for their new Spatial AI OpenCV camera, called OAK-D. Here is a little description of what we want to do. 
 
